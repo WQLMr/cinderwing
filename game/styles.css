@@ -1,0 +1,24 @@
+/* Cinderwing stage: dawn-teal letterbox, canvas keeps 1280x800 logic size. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0; height: 100%;
+  background: radial-gradient(120% 100% at 50% 0%, #123b42 0%, #071e24 55%, #031114 100%);
+  font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  overflow: hidden;
+}
+#stage {
+  height: 100%; display: grid; place-items: center;
+  padding: 18px;
+}
+#game {
+  width: min(100%, calc((100vh - 36px) * 1.6));
+  aspect-ratio: 1280 / 800;
+  border-radius: 14px;
+  box-shadow: 0 30px 90px rgba(0,0,0,.65), 0 0 0 1px rgba(255,183,92,.25), 0 0 70px rgba(255,122,61,.12);
+  background: #0a2e35;
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+}
+#fallback { color: #ffe9c9; text-align: center; }
+#fallback h1 { letter-spacing: .35em; font-weight: 800; }
